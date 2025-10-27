@@ -1,0 +1,252 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+nav {
+    padding: 18px 15px;
+    background-color: white;
+    position: fixed;
+    width: 100%;
+    box-shadow: 0 0 8px 0 black;
+    z-index: 99;
+}
+
+nav p a, nav ul li a {
+    text-decoration: none;
+    color: black;
+    letter-spacing: 3px;
+    padding: 10px 12px;
+}
+
+nav p a:hover, nav ul li a:hover {
+    background-color: gainsboro;
+}
+
+nav ul {
+    list-style-type: none;
+    float: right;
+    margin-top: -17px;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+.banner {
+    position: relative;
+}
+
+.banner p {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    font-size: 35px;
+    letter-spacing: 5px;
+    color: rgba(0, 0, 0, 0.462);
+}
+
+.about {
+    padding: 80px 200px;
+}
+
+.about .left {
+    float: left;
+    margin-right: 50px;
+}
+
+.about .left img {
+    width: 500px;
+    border-radius: 10px;
+    opacity: .7;
+}
+
+.about .right h1{
+    font-size: 40px;
+    text-align: center;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.about .right h4 {
+    text-align: center;
+    letter-spacing: 5px;
+    font-weight: 100;
+    padding: 25px 0 40px;
+}
+
+.about .right .up {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about .right span {
+    background-color: gainsboro;
+    padding: 3px 5px;
+}
+
+.about .right .down {
+    padding-top: 25px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.549);
+}
+
+.line {
+    height: .1px;
+    background-color: rgba(0, 0, 0, 0.105);
+    margin: 100px 200px 50px;
+}
+
+.menu {
+    padding: 80px 200px;
+}
+
+.menu .left {
+    float: left;
+    margin-right: 50px;
+}
+.menu .left h1{
+    font-size: 40px;
+    text-align: center;
+    letter-spacing: 3px;
+    font-weight: 500;
+    padding-bottom: 30px;
+}
+
+.menu .left .up {
+    font-size: 20px;
+    letter-spacing: 5px;
+}
+
+.menu .left .down {
+    padding: 25px 0 45px;
+    color: rgba(0, 0, 0, 0.549);
+}
+
+.menu .right img {
+    width: 500px;
+    border-radius: 10px;
+    opacity: .7;
+}
+
+.line1 {
+    height: .1px;
+    background-color: rgba(0, 0, 0, 0.105);
+    margin: 0px 200px 50px;
+}
+
+.contact {
+    padding: 30px 200px 80px;
+}
+
+.contact h1{
+    font-size: 40px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    padding-bottom: 30px;
+}
+
+.contact .add {
+    font-size: 20px;
+    color: rgb(105, 133, 158);
+    font-weight: 600;
+    padding: 20px 0;
+}
+
+.contact form {
+    padding-top: 20px;
+}
+
+.contact form input {
+    width: 100%;
+    height: 45px;
+    margin-bottom: 10px;
+    text-indent: 10px;
+    border-width: 0 0 1px 0;
+    font-size: 17px;
+}
+
+.contact button {
+    padding: 10px 15px;
+    border: none;
+    margin-top: 15px;
+}
+
+.contact button:hover {
+    background-color: gainsboro;
+}
+
+footer {
+    padding: 70px 0;
+    background-color: rgba(220, 220, 220, 0.268);
+}
+
+footer p {
+    text-align: center;
+}
+
+footer p a {
+    color: black;
+}
+
+footer p a:hover {
+    color: green;
+}
+
+@media screen and (max-width: 1025px) {
+    .about, .menu, .contact {
+        padding: 80px 20px;
+    }
+
+    .about .left img, .menu .right img {
+        width: 450px;
+    }
+
+    .line {
+    margin: 100px 20px 50px;
+    }
+
+    .line1 {
+        margin: 0px 20px 50px;
+    }
+    
+}
+
+@media screen and (max-width:769px) {
+    .about .left img{
+        width: 350px;
+    }
+
+    .about .right .down {
+        display: none;
+    }
+
+    .line {
+    margin: 0px 20px 0px;
+    }
+
+    .menu .right img{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:426px) {
+   nav ul {
+    display: none;
+   }
+
+   .about .left img {
+    display: none;
+   }
+
+    .about .right .down {
+        display: block;
+    }
+
+    .line1 {
+        margin: 0px 20px 0px;
+    }
+}
